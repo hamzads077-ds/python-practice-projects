@@ -1,6 +1,5 @@
 # 🐍 Python Practice Projects
 
-[![Views](https://komarev.com/ghpvc/?username=hamzads077-ds-python-practice&style=for-the-badge&color=brightgreen&label=VIEWS)](https://github.com/hamzads077-ds/python-practice-projects)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
 A collection of beginner-friendly Python scripts created while practicing core programming fundamentals, conditional logic, user input handling, and basic problem-solving.
@@ -18,7 +17,9 @@ A collection of beginner-friendly Python scripts created while practicing core p
 
 ---
 
-## 🚀 How to Run
+## 📊 Repository Stats
 
-```bash
-python "Calculator simple.py"
+[![Stars](https://img.shields.io/github/stars/hamzads077-ds/Periodic-Table-Database?style=for-the-badge&logo=github&color=yellow)](https://github.com/hamzads077-ds/Periodic-Table-Database/stargazers)
+[![Forks](https://img.shields.io/github/forks/hamzads077-ds/Periodic-Table-Database?style=for-the-badge&logo=github&color=blue)](https://github.com/hamzads077-ds/Periodic-Table-Database/network/members)
+[![Views](https://komarev.com/ghpvc/?username=hamzads077-ds-Periodic-Table-Database&style=for-the-badge&color=brightgreen&label=VIEWS)](https://github.com/hamzads077-ds/Periodic-Table-Database
+)
