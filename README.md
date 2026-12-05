@@ -19,7 +19,6 @@ A collection of beginner-friendly Python scripts created while practicing core p
 
 ## 📊 Repository Stats
 
-[![Stars](https://img.shields.io/github/stars/hamzads077-ds/Periodic-Table-Database?style=for-the-badge&logo=github&color=yellow)](https://github.com/hamzads077-ds/Periodic-Table-Database/stargazers)
-[![Forks](https://img.shields.io/github/forks/hamzads077-ds/Periodic-Table-Database?style=for-the-badge&logo=github&color=blue)](https://github.com/hamzads077-ds/Periodic-Table-Database/network/members)
-[![Views](https://komarev.com/ghpvc/?username=hamzads077-ds-Periodic-Table-Database&style=for-the-badge&color=brightgreen&label=VIEWS)](https://github.com/hamzads077-ds/Periodic-Table-Database
-)
+[![Stars](https://img.shields.io/github/stars/hamzads077-ds/python-practice-projects?style=for-the-badge&logo=github&color=yellow)](https://github.com/hamzads077-ds/python-practice-projects/stargazers)
+[![Forks](https://img.shields.io/github/forks/hamzads077-ds/python-practice-projects?style=for-the-badge&logo=github&color=blue)](https://github.com/hamzads077-ds/python-practice-projects/network/members)
+[![Views](https://komarev.com/ghpvc/?username=hamzads077-ds-python-practice-projects&style=for-the-badge&color=brightgreen&label=VIEWS)](https://github.com/hamzads077-ds/python-practice-projects)
