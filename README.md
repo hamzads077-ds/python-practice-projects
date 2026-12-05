@@ -1,2 +1,24 @@
-# python-practice-projects. 
-My basic Python practice programs and scripts.
+# 🐍 Python Practice Projects
+
+[![Views](https://komarev.com/ghpvc/?username=hamzads077-ds-python-practice&style=for-the-badge&color=brightgreen&label=VIEWS)](https://github.com/hamzads077-ds/python-practice-projects)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+A collection of beginner-friendly Python scripts created while practicing core programming fundamentals, conditional logic, user input handling, and basic problem-solving.
+
+---
+
+## 📂 Practice Scripts
+
+- **`Calculator simple.py`** — Basic arithmetic calculator for two numbers.
+- **`Grading system.py`** — Student grade evaluation using `if-elif-else` conditions.
+- **`Login system.py`** — Simple username and password verification script.
+- **`conditional statement.py`** — Practice exercises on decision-making and boolean logic.
+- **`movie_ticket_booking_calculator`** — Ticket pricing calculator based on age/category rules.
+- **`shoping discount.py`** — Shopping bill and discount calculation script.
+
+---
+
+## 🚀 How to Run
+
+```bash
+python "Calculator simple.py"
