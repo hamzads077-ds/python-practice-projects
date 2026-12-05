@@ -2,7 +2,15 @@
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
+**My basic Python practice programs and scripts.**
+
 A collection of beginner-friendly Python scripts created while practicing core programming fundamentals, conditional logic, user input handling, and basic problem-solving.
+
+```python
+print("Hello World! ")
+
+print("Hamza Shah")
+```
 
 ---
 
