@@ -1,1 +1,27 @@
+import pandas as pd
 
+data = {
+    'Name': ['Alice', 'Bob', 'charlie', 'David'],
+    'Age' : [25, 30, 22, 35],
+    'City': ['New York', 'Paris', 'London', 'Berlin'],
+    'Salary': [70000, 80000, 60000, 90000]
+}
+
+df = pd.DataFrame(data)
+print("Original DataFrame: \n", df)
+
+# Label-based Selection (.LOc)
+subset_loc = df.loc[1:3, ['Name', 'Salary']]
+print('Subset with .loc:\n', subset_loc)
+
+# Integer-based Selection (.iloc)
+subset_iloc = df.iloc[0:2, 1:3]
+print("subset with .iloc:\n", subset_iloc)
+
+# Boolean filtering
+high_salary = df[df['Salary'] > 75000]
+print('High salary Filter:\n', high_salary)
+
+# Safe Assignment using .Loc
+df.loc[df['Age'] < 30, 'Salary'] = 65000
+print("Low age salary change:\n", df.loc[df['Age'] < 30, 'Salary'])
